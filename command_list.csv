@@ -1,0 +1,87 @@
+    1  date
+    2  clear
+    3  git config -- global user.name aydincyuksel
+    4  git config -- global user.mail aydincyuksel@gmail.com
+    5  clear
+    6  cd destkop
+    7  cd desktop
+    8  pwd
+    9  [200~git --version
+   10  git --version
+   11  mkdir C:\Users\<KULLANICI_ADIN>\Desktop\HW10
+   12  mkdir desktop
+   13  mkdir hw10
+   14  pwd
+   15  mkdir hw10
+   16  clear
+   17  pwd
+   18  mkdir hw10
+   19  mkdir yeni
+   20  [200~mkdir C:\Users\<KULLANICI_ADIN>\Desktop\HW10
+   21  clear
+   22   C:\Users\<aydincy>\Desktop\HW10
+   23  clear
+   24  pwd
+   25  cd desktop
+   26  mkdir hw10
+   27  cd hw10
+   28  cd hw10
+   29  git config --global user.name "aydincyuksel"
+   30  git config --global user.email "aydincyuksel@gmail.com"
+   31   
+   32  git clone https://github.com/aydincyuksel/HW_10.git
+   33  cd hw10
+   34  cd HW_10
+   35  [200~touch text_ignore.txt
+   36  touch te
+   37  touch text_ignore.txt
+   38  notepad .gitignore
+   39  git status
+   40  git add .
+   41  git commit -m "Add text_ignore.txt to .gitignore"
+   42  git status
+   43  touch main_test.txt
+   44  pwd
+   45  [200~git log --oneline
+   46  git log --online
+   47  pwd
+   48  cd hw10
+   49  ls
+   50  ls -a
+   51  ls a
+   52  clear
+   53  ls -a
+   54  ls
+   55  ls -a
+   56  cd ..
+   57  cd ~/Desktop/HW10/HW_10
+   58  ls -a
+   59  git log --oneline
+   60  touch main_test.txt
+   61  git add .
+   62  git commit -m "Add main_test.txt"
+   63  git status
+   64  clean
+   65  clear
+   66  git checkout -b develop
+   67  touch develop_test.txt
+   68   
+   69  git add .
+   70  git commit -m "Add develop_test.txt"
+   71  echo "Bu develop dalındaki bir test dosyasıdır." > develop_test.txt
+   72  git status
+   73  [200~git add .
+   74  git commit -m "Update develop_test.txt with content"
+   75  git add .
+   76  git commit -m "Update develop_test.txt with content"
+   77  git status
+   78  git checkout main
+   79  clear
+   80  git merge develop
+   81  git log
+   82  git log --online
+   83  git log -- online
+   84  clear
+   85  git log
+   86  q
+   87  history > command_list.csv
